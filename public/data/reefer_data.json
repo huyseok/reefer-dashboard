@@ -1,0 +1,144 @@
+{
+  "monthlyData": [
+    {
+      "month": "2024-01",
+      "container20": 483,
+      "container40": 1162,
+      "teu": 2807,
+      "rpt": 651
+    },
+    {
+      "month": "2024-02",
+      "container20": 357,
+      "container40": 1074,
+      "teu": 2505,
+      "rpt": 640
+    },
+    {
+      "month": "2024-03",
+      "container20": 531,
+      "container40": 1426,
+      "teu": 3383,
+      "rpt": 653
+    },
+    {
+      "month": "2024-04",
+      "container20": 467,
+      "container40": 1389,
+      "teu": 3245,
+      "rpt": 695
+    },
+    {
+      "month": "2024-05",
+      "container20": 632,
+      "container40": 1492,
+      "teu": 3616,
+      "rpt": 734
+    },
+    {
+      "month": "2024-06",
+      "container20": 567,
+      "container40": 1498,
+      "teu": 3563,
+      "rpt": 778
+    },
+    {
+      "month": "2024-07",
+      "container20": 542,
+      "container40": 1436,
+      "teu": 3414,
+      "rpt": 847
+    },
+    {
+      "month": "2024-08",
+      "container20": 552,
+      "container40": 1450,
+      "teu": 3452,
+      "rpt": 841
+    },
+    {
+      "month": "2024-09",
+      "container20": 575,
+      "container40": 1352,
+      "teu": null,
+      "rpt": 815
+    },
+    {
+      "month": "2024-10",
+      "container20": 714,
+      "container40": 1459,
+      "teu": 3632,
+      "rpt": 769
+    },
+    {
+      "month": "2024-11",
+      "container20": 683,
+      "container40": 1642,
+      "teu": 3967,
+      "rpt": 794
+    },
+    {
+      "month": "2024-12",
+      "container20": 655,
+      "container40": 1365,
+      "teu": 3385,
+      "rpt": 846
+    },
+    {
+      "month": "2025-01",
+      "container20": 507,
+      "container40": 1275,
+      "teu": 3057,
+      "rpt": 787
+    },
+    {
+      "month": "2025-02",
+      "container20": 467,
+      "container40": 1273,
+      "teu": 3013,
+      "rpt": 743
+    },
+    {
+      "month": "2025-03",
+      "container20": 589,
+      "container40": 1495,
+      "teu": 3579,
+      "rpt": 763
+    },
+    {
+      "month": "2025-04",
+      "container20": 616,
+      "container40": 1375,
+      "teu": 3366,
+      "rpt": 787
+    },
+    {
+      "month": "2025-05",
+      "container20": 640,
+      "container40": 1546,
+      "teu": 3732,
+      "rpt": 798
+    },
+    {
+      "month": "2025-06",
+      "container20": 670,
+      "container40": 1376,
+      "teu": 3422,
+      "rpt": 826
+    },
+    {
+      "month": "2025-07",
+      "container20": 666,
+      "container40": 1612,
+      "teu": 3890,
+      "rpt": 777.16
+    },
+    {
+      "month": "2025-08",
+      "container20": 680,
+      "container40": 1600,
+      "teu": 3880,
+      "rpt": 805
+    }
+  ]
+}
